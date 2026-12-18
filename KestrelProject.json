@@ -1,0 +1,139 @@
+{
+  "version": "1.1.0",
+  "name": "My New Game",
+  "activeSceneId": "scene-3d-1797583709825",
+  "scripts": [],
+  "textures": [],
+  "models": [],
+  "audioClips": [],
+  "prefabs": [],
+  "scenes": [
+    {
+      "id": "scene-3d-1797583709825",
+      "name": "Main Scene (3D)",
+      "mode": "3D",
+      "skyColor": "#0d0f12",
+      "ambientColor": "#cbd5e1",
+      "fogEnabled": true,
+      "entities": [
+        {
+          "id": "ent-cam-1797583709825",
+          "name": "Main Camera",
+          "parentId": null,
+          "active": true,
+          "tag": "MainCamera",
+          "kind": "camera",
+          "position": [
+            0,
+            4.5,
+            9.5
+          ],
+          "rotation": [
+            -20,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": {
+            "color": "#64748b",
+            "roughness": 0.5,
+            "metalness": 0
+          },
+          "camera": {
+            "fov": 55,
+            "orthoSize": 5.5,
+            "clearColor": "#0d0f12"
+          },
+          "scripts": []
+        },
+        {
+          "id": "ent-light-1797583709825",
+          "name": "Directional Light",
+          "parentId": null,
+          "active": true,
+          "tag": "Light",
+          "kind": "directionalLight",
+          "position": [
+            6,
+            10,
+            5
+          ],
+          "rotation": [
+            -45,
+            30,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": {
+            "color": "#fff3d6",
+            "roughness": 0.5,
+            "metalness": 0
+          },
+          "light": {
+            "color": "#fff2d6",
+            "intensity": 2,
+            "range": 40
+          },
+          "scripts": []
+        },
+        {
+          "id": "ent-ground-1797583709825",
+          "name": "Ground",
+          "parentId": null,
+          "active": true,
+          "tag": "Environment",
+          "kind": "plane",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            16,
+            1,
+            16
+          ],
+          "material": {
+            "color": "#1e2430",
+            "roughness": 0.85,
+            "metalness": 0.1
+          },
+          "physics": {
+            "enabled": true,
+            "bodyType": "static",
+            "colliderShape": "box",
+            "mass": 1,
+            "useGravity": false,
+            "gravityScale": 1,
+            "bounciness": 0,
+            "drag": 0,
+            "isTrigger": false
+          },
+          "scripts": []
+        }
+      ]
+    }
+  ],
+  "buildSettings": {
+    "productName": "MyNewGame",
+    "companyName": "IndieStudio",
+    "targetPlatform": "webgl",
+    "desktopRuntime": "tauri",
+    "resolutionWidth": 1280,
+    "resolutionHeight": 720,
+    "lowRamPreset": true
+  }
+}
